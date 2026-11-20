@@ -1,0 +1,58 @@
+# packages in environment at /Users/hannahflinn/miniconda3/envs/her2_project:
+#
+# Name                     Version          Build                 Channel
+_openmp_mutex              4.5              8_kmp_llvm            conda-forge
+abnumber                   0.4.4            pyhdfd78af_0          bioconda
+anarci                     2020.04.23       py_3                  bioconda
+biopython                  1.88             py311h5e2e7b6_1       conda-forge
+bzip2                      1.0.8            h6c40b1e_6
+c-ares                     1.34.9           had63097_0            conda-forge
+ca-certificates            2026.10.23       hbd8a1cb_0            conda-forge
+curl                       7.79.1           h97da3c1_1            conda-forge
+expat                      2.7.1            h6d0c2b6_0
+gettext                    0.25.1           he52a196_1            conda-forge
+gettext-tools              0.25.1           h3184127_1            conda-forge
+git                        2.33.0           pl5321h2185044_1      conda-forge
+hmmer                      3.4              h5eaf441_3            bioconda
+krb5                       1.19.3           hb98e516_0            conda-forge
+libasprintf                0.25.1           h3184127_1            conda-forge
+libasprintf-devel          0.25.1           h3184127_1            conda-forge
+libblas                    3.11.0           12_he492b99_openblas  conda-forge
+libcblas                   3.11.0           12_h9b27e0a_openblas  conda-forge
+libcurl                    7.79.1           h97da3c1_1            conda-forge
+libcxx                     19.1.7           haebbb44_3
+libedit                    3.1.20250104     pl5321ha958ccf_0      conda-forge
+libev                      4.33             ha3d0635_3            conda-forge
+libffi                     3.4.4            hecd8cb5_1
+libgcc                     16.2.0           h13771c8_7            conda-forge
+libgettextpo               0.25.1           h3184127_1            conda-forge
+libgettextpo-devel         0.25.1           h3184127_1            conda-forge
+libgfortran                16.2.0           h7e5c614_7            conda-forge
+libgfortran5               16.2.0           h2539e6c_7            conda-forge
+libiconv                   1.18             h4ae439b_3            conda-forge
+libintl                    0.25.1           h3184127_1            conda-forge
+libintl-devel              0.25.1           h3184127_1            conda-forge
+liblapack                  3.11.0           12_h859234e_openblas  conda-forge
+libnghttp2                 1.43.0           hfd382f3_1            conda-forge
+libopenblas                0.3.34           openmp_h9e49c7b_1     conda-forge
+libssh2                    1.10.0           hd3787cc_2            conda-forge
+llvm-openmp                19.1.7           ha54dae1_1            conda-forge
+ncurses                    6.5              h923df54_0
+numpy                      2.4.6            py311h2c4eb96_0       conda-forge
+openssl                    3.6.5            h332eb6d_0            conda-forge
+pandas                     3.0.5            py311h2a74ac8_1       conda-forge
+pcre2                      10.37            ha16e1b2_0            conda-forge
+perl                       5.32.1           10_hd115831_perl5     conda-forge
+pip                        26.2.2           pyhc872135_0
+python                     3.11.13          hbff2529_0
+python-dateutil            4.0.0            pyh5ded981_0          conda-forge
+python-tzdata              2026.6           pyh5ded981_0          conda-forge
+python_abi                 3.11             2_cp311               conda-forge
+readline                   8.3              h49f2429_0
+setuptools                 78.1.1           py311hecd8cb5_0
+sqlite                     3.50.2           hc8b0dd6_1
+tk                         8.6.15           h3a5a201_0
+tzdata                     2026c            he532380_0
+wheel                      0.45.1           py311hecd8cb5_0
+xz                         5.6.4            h46256e1_1
+zlib                       1.2.13           h4b97444_1

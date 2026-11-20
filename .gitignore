@@ -1,0 +1,24 @@
+# macOS files
+.DS_Store
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Large raw datasets
+data/raw/AVIDa_hHER2/
+data/raw/SAbDab/
+*.zip
+*.tar.gz
+*.fastq
+*.fastq.gz
+
+# Laboratory reference data
+data/raw/lab_binder/
+results/tables/FRP5_IMGT_CDRs.csv
+
+# Temporary environments
+.venv/
+venv/
+.Rhistory
+.RData
