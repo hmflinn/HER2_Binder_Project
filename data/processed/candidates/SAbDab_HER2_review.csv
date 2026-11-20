@@ -1,0 +1,56 @@
+PDB,SABDAB_ID,Hchain,Lchain,antigen_name,antigen_species,type,compound
+pdb_00001l7i,sabdab2_H0011L0011,H,L,,,FAB,Crystal Structure of the anti-ErbB2 Fab2C4
+pdb_00001s78,sabdab2_H0011L0011,D,C,Receptor protein-tyrosine kinase erbB-2,homo sapiens,FAB,Insights into ErbB signaling from the structure of the ErbB2-pertuzumab complex
+pdb_00001s78,sabdab2_H0011L0011,F,E,Receptor protein-tyrosine kinase erbB-2,homo sapiens,FAB,Insights into ErbB signaling from the structure of the ErbB2-pertuzumab complex
+pdb_00006oge,sabdab2_H0011L0011,C,B,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Cryo-EM structure of Her2 extracellular domain-Trastuzumab Fab-Pertuzumab Fab complex
+pdb_00008ffj,sabdab2_H0011L0011,J,Q,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Structure of Zanidatamab bound to HER2
+pdb_00008pwh,sabdab2_H0011L0011,D,C,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Atomic structure and conformational variability of the HER2-Trastuzumab-Pertuzumab complex
+pdb_00008q6j,sabdab2_H0011L0011,D,C,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Atomic structure and conformational variability of the HER2-Trastuzumab-Pertuzumab complex
+pdb_00001fvc,sabdab2_H0013L0013,B,A,,,FV,X-RAY STRUCTURES OF THE ANTIGEN-BINDING DOMAINS FROM THREE VARIANTS OF HUMANIZED ANTI-P185-HER2 ANTIBODY 4D5 AND COMPARISON WITH MOLECULAR MODELING
+pdb_00001fvc,sabdab2_H0013L0013,D,C,,,FV,X-RAY STRUCTURES OF THE ANTIGEN-BINDING DOMAINS FROM THREE VARIANTS OF HUMANIZED ANTI-P185-HER2 ANTIBODY 4D5 AND COMPARISON WITH MOLECULAR MODELING
+pdb_00001n8z,sabdab2_H0013L0013,B,A,Receptor protein-tyrosine kinase erbB-2,homo sapiens,FAB,Crystal structure of extracellular domain of human HER2 complexed with Herceptin Fab
+pdb_00006oge,sabdab2_H0013L0013,E,D,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Cryo-EM structure of Her2 extracellular domain-Trastuzumab Fab-Pertuzumab Fab complex
+pdb_00006zqk,sabdab2_H0013L0013,A1,A2,"1,2-ETHANEDIOL",,FV,HER2-binding scFv-Fab fusion 841
+pdb_00006zqk,sabdab2_H0013L0013,C1,C2,"1,2-ETHANEDIOL",,FV,HER2-binding scFv-Fab fusion 841
+pdb_00007mn8,sabdab2_H0013L0013,D,C,"Receptor tyrosine-protein kinase erbB-2,Maltose/maltodextrin-binding periplasmic protein",escherichia coli,FAB,Structure of the HER2/HER3/NRG1b Heterodimer Extracellular Domain bound to Trastuzumab Fab
+pdb_00008pwh,sabdab2_H0013L0013,B,A,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Atomic structure and conformational variability of the HER2-Trastuzumab-Pertuzumab complex
+pdb_00008q6j,sabdab2_H0013L0013,B,A,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Atomic structure and conformational variability of the HER2-Trastuzumab-Pertuzumab complex
+pdb_00001fve,sabdab2_H0013L0068,B,A,,,FAB,X-RAY STRUCTURES OF THE ANTIGEN-BINDING DOMAINS FROM THREE VARIANTS OF HUMANIZED ANTI-P185-HER2 ANTIBODY 4D5 AND COMPARISON WITH MOLECULAR MODELING
+pdb_00001fve,sabdab2_H0013L0068,D,C,,,FAB,X-RAY STRUCTURES OF THE ANTIGEN-BINDING DOMAINS FROM THREE VARIANTS OF HUMANIZED ANTI-P185-HER2 ANTIBODY 4D5 AND COMPARISON WITH MOLECULAR MODELING
+pdb_00003be1,sabdab2_H0013L00CF,H,L,Receptor tyrosine-protein kinase erbB-2|2-(N-MORPHOLINO)-ETHANESULFONIC ACID,homo sapiens,FAB,Dual specific bH1 Fab in complex with the extracellular domain of HER2/ErbB-2
+pdb_00001fvd,sabdab2_H006CL0068,B,A,,,FAB,X-RAY STRUCTURES OF THE ANTIGEN-BINDING DOMAINS FROM THREE VARIANTS OF HUMANIZED ANTI-P185-HER2 ANTIBODY 4D5 AND COMPARISON WITH MOLECULAR MODELING
+pdb_00001fvd,sabdab2_H006CL0068,D,C,,,FAB,X-RAY STRUCTURES OF THE ANTIGEN-BINDING DOMAINS FROM THREE VARIANTS OF HUMANIZED ANTI-P185-HER2 ANTIBODY 4D5 AND COMPARISON WITH MOLECULAR MODELING
+pdb_00002gjj,sabdab2_H00CDL00B0,A2,A1,GLYCEROL,,FV,Crystal structure of a single chain antibody scA21 against Her2/ErbB2
+pdb_00002gjj,sabdab2_H00CDL00B0,B2,B1,GLYCEROL,,FV,Crystal structure of a single chain antibody scA21 against Her2/ErbB2
+pdb_00003n85,sabdab2_H00GWL00EX,H,L,Receptor tyrosine-protein kinase erbB-2|SULFATE ION,homo sapiens,FAB,Crystallographic trimer of HER2 extracellular regions in complex with tryptophan-rich antibody fragment
+pdb_00003h3b,sabdab2_H00HML00B0,C2,C1,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FV,Crystal structure of the single-chain Fv (scFv) fragment of an anti-ErbB2 antibody chA21 in complex with residues 1-192 of ErbB2 extracellular domain
+pdb_00003h3b,sabdab2_H00HML00B0,D2,D1,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FV,Crystal structure of the single-chain Fv (scFv) fragment of an anti-ErbB2 antibody chA21 in complex with residues 1-192 of ErbB2 extracellular domain
+pdb_00003wsq,sabdab2_H00Q4L00MB,H,L,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Structure of HER2 with an Fab
+pdb_00003wlw,sabdab2_H00RQL00NS,C,D,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Molecular Architecture of the ErbB2 Extracellular Domain Homodimer
+pdb_00003wlw,sabdab2_H00RQL00NS,H,L,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Molecular Architecture of the ErbB2 Extracellular Domain Homodimer
+pdb_00005tdn,sabdab2_H01DRL016C,B,A,,,FAB,Crystal structure of the Fab fragment of anti-HER2 antibody 4D5 with redesigned heavy and light chain interfaces
+pdb_00005tdn,sabdab2_H01DRL016C,D,C,,,FAB,Crystal structure of the Fab fragment of anti-HER2 antibody 4D5 with redesigned heavy and light chain interfaces
+pdb_00005tdp,sabdab2_H01DRL016C,B,A,,,FAB,Crystal structure of the Fab fragment of anti-HER2 antibody 4D5 with redesigned heavy and light chain interfaces
+pdb_00005tdp,sabdab2_H01DRL016C,D,C,,,FAB,Crystal structure of the Fab fragment of anti-HER2 antibody 4D5 with redesigned heavy and light chain interfaces
+pdb_00005tdo,sabdab2_H01F7L017D,B,A,,,FAB,Crystal structure of the Fab fragment of anti-HER2 antibody 4D5 with redesigned heavy and light chain interfaces
+pdb_00005tdo,sabdab2_H01F7L017D,D,C,,,FAB,Crystal structure of the Fab fragment of anti-HER2 antibody 4D5 with redesigned heavy and light chain interfaces
+pdb_00005my6,sabdab2_H01FTL0000,B,,Receptor tyrosine-protein kinase erbB-2,homo sapiens,SD-H,Crystal structure of a HER2-Nb complex
+pdb_00005o4g,sabdab2_H01KML018W,B,A,Receptor tyrosine-protein kinase erbB-2|2-acetamido-2-deoxy-beta-D-glucopyranose,homo sapiens,FAB,HER2 in complex with Fab MF3958
+pdb_00006bgt,sabdab2_H01NTL00ZM,B,A,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Structure of Trastuzumab Fab mutant in complex with Her2 extracellular domain
+pdb_00006att,sabdab2_H01TGL01FH,H,L,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,39S Fab bound to HER2 ecd
+pdb_00006j71,sabdab2_H026ML01RP,B2,B1,Receptor tyrosine-protein kinase erbB-2|beta-D-mannopyranose,homo sapiens,FV,HuA21-scFv in complex with the extracellular domain(ECD) of HER2
+pdb_00007qvk,sabdab2_H02W8L0000,BBB,,Receptor tyrosine-protein kinase erbB-2,homo sapiens,SD-H,NM-02 in complex with HER2-ECD
+pdb_00008jyq,sabdab2_H04A2L03B2,A,B,H2CasMab-1 epitope peptide,,FV,Crystal structure of cancer-specific anti-HER2 antibody H2Mab-214 in complex with epitope peptide
+pdb_00008jyq,sabdab2_H04A2L03B2,D,E,H2CasMab-1 epitope peptide,,FV,Crystal structure of cancer-specific anti-HER2 antibody H2Mab-214 in complex with epitope peptide
+pdb_00006zqk,sabdab2_H04ADL04VM,B,A3,"1,2-ETHANEDIOL",,FAB,HER2-binding scFv-Fab fusion 841
+pdb_00006zqk,sabdab2_H04ADL04VM,D,C3,"1,2-ETHANEDIOL",,FAB,HER2-binding scFv-Fab fusion 841
+pdb_00008jyr,sabdab2_H04GEL03F9,H,L,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Crystal structure of anti-HER2 antibody H2Mab-119 in complex with HER2 domain I
+pdb_00008vqd,sabdab2_H04VEL03Q7,C,B,Receptor tyrosine-protein kinase erbB-2/hIgG1 Fc domain fusion,homo sapiens,FV,HER2 S310F in complex with TL1 Fab
+pdb_00009iut,sabdab2_H0502L03TH,A,B,H2Mab-250 epitope peptide,,FV,Crystal structure of cancer-specific anti-HER2 antibody H2Mab-250 in complex with epitope peptide
+pdb_00009iut,sabdab2_H0502L03TH,D,E,H2Mab-250 epitope peptide,,FV,Crystal structure of cancer-specific anti-HER2 antibody H2Mab-250 in complex with epitope peptide
+pdb_00009mtx,sabdab2_H0534L0000,A,,receptor protein-tyrosine kinase,homo sapiens,SD-H,CryoEM structure of extracellular domain of human HER2 complexed with nano-bodies 29E09
+pdb_00009l1s,sabdab2_H05DEL0011,C,B,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FAB,Structure of the HER2 (S310F) - pertuzumab (T30S/D31A) complex
+pdb_00009mte,sabdab2_H05E4L0000,B,,Receptor tyrosine-protein kinase erbB-2,homo sapiens,SD-H,CryoEM structure of extracellular domain of human HER2 complexed with two nano-bodies 27A05 and 47D05
+pdb_00009mte,sabdab2_H05E5L0000,A,,Receptor tyrosine-protein kinase erbB-2,homo sapiens,SD-H,CryoEM structure of extracellular domain of human HER2 complexed with two nano-bodies 27A05 and 47D05
+pdb_00009t3s,sabdab2_H05H4L046R,H,L,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FV,Structure of human HER2 in complex with EPS226 Fab
+pdb_00009t3r,sabdab2_H05H4L04AR,H,L,Receptor tyrosine-protein kinase erbB-2,homo sapiens,FV,Structure of human HER2 in complex with EPS232 Fab

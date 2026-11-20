@@ -85,3 +85,34 @@ Total project directory: 4.0 MB.
 ### Next Steps
 Bulk acquisition ofBulk acquisition ofBulk acquia
 and sequence records.
+
+## SAbDab2 HER2 Antibody Acquisition and Curation
+
+Date: November 20, 2026
+
+### Data acquisition
+- Downloaded 22,866 SAbDab2 antibody records.
+- Screened antigen names and compound descriptions.
+- Identified 55 HER2-associated records.
+
+### Quality control and evidence filtering
+- All 55 records passed basic sequence QC.
+- Human HER2 complexes: 29 records.
+- Supplementary review: 20 records.
+- HER2 peptide complexes: 4 records.
+- Mutant HER2 complexes: 2 records.
+- Selected human HER2 complexes for primary analysis.
+
+### Deduplication and results
+- Deduplicated exact VH and VL sequence combinations.
+- Removed 10 redundant records.
+- Retained 19 unique primary antibody candidates.
+- Final dataset: 14 paired and 5 single-domain antibodies.
+- Exported curated CSV metadata and separate FASTA files.
+
+### Limitations
+- Sequence uniqueness does not establish epitope uniqueness.
+- Structural evidence does not establish comparative affinity.
+- Metadata-based classification requires careful interpretation.
+- Supplementary records were retained for traceability.
+
