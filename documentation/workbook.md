@@ -157,3 +157,21 @@ Date: November 20, 2026
 - Sequence diversity will be evaluated separately by source.
 - Binding labels do not provide comparative affinity measurements.
 
+
+## Mason Position-Specific Sequence Variability
+
+- Retained 11,411 unique positive VH/VL pairs.
+- Removed two redundant positive sequence pairs.
+- Calculated Shannon entropy at each sequence position.
+- VH: 10 variable positions (99-108).
+- VL: 9 variable positions (89-97).
+- Coordinates represent raw amino acid positions.
+
+### Sequence variability results
+- Maximum VH entropy: 3.879666 bits at position 101.
+- Maximum VL entropy: 0.109651 bits at position 93.
+- Sequence diversity is concentrated in localized regions.
+- VH exhibits substantially greater amino acid diversity.
+- CDR boundaries require standardized antibody numbering.
+- Results exported to Mason_position_entropy.csv.
+
