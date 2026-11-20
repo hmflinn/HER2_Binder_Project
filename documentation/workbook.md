@@ -83,8 +83,7 @@ Structural reference files: 3.6 MB.
 Total project directory: 4.0 MB.
 
 ### Next Steps
-Bulk acquisition ofBulk acquisition ofBulk acquia
-and sequence records.
+Bulk acquisition of HER2 antibody metadata and sequence records.
 
 ## SAbDab2 HER2 Antibody Acquisition and Curation
 
