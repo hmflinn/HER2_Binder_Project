@@ -23,3 +23,8 @@ venv/
 .Rhistory
 .RData
 data/raw/Mason_HER2/
+
+# Derived sequence files pending redistribution review
+data/processed/candidates/Mason_HER2_curated.csv
+data/processed/candidates/Mason_paired_*.fasta
+data/processed/candidates/HER2_public_candidates.csv

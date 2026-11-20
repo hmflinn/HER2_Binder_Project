@@ -213,3 +213,31 @@ Date: November 20, 2026
 - Heavy and kappa light chains correctly identified.
 - All six CDR regions successfully extracted.
 
+
+## Figure 1: Mason Antibody Sequence Variability
+
+- Generated using R, ggplot2, dplyr and patchwork.
+- Input: Mason_position_entropy.csv.
+- Analysis includes 11,411 unique positive pairs.
+- Panel A: VH position-specific Shannon entropy.
+- Panel B: VL position-specific Shannon entropy.
+- Panel C: conserved and variable positions.
+
+### Figure 1 results
+- VH conservation: 110/120 positions (91.67%).
+- VL conservation: 98/107 positions (91.59%).
+- Maximum VH entropy: 3.879666 bits.
+- Maximum VL entropy: 0.109651 bits.
+- Maximum VH entropy was 35.4-fold greater.
+- Entropy panels use different vertical scales.
+- Coordinates represent raw sequence positions.
+
+### Figure 1 outputs
+- Script: scripts/plot_mason_entropy.R
+- PNG: results/figures/Mason_sequence_entropy.png
+- PDF: results/figures/Mason_sequence_entropy.pdf
+- PNG resolution: 300 DPI.
+- PDF exported in vector format.
+- Figure dimensions: 8 x 10 inches.
+- Figure visually reviewed and approved.
+
