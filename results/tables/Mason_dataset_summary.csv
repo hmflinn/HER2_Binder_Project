@@ -1,0 +1,12 @@
+metric,value
+total_records,22779
+positive_records,11413
+negative_records,11366
+unique_VH,22554
+unique_VL,224
+unique_pairs,22777
+conflicting_pairs,0
+missing_values,0
+positive_unique_VH,11277
+positive_unique_VL,135
+dominant_positive_VL,11279

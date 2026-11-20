@@ -115,3 +115,45 @@ Date: November 20, 2026
 - Metadata-based classification requires careful interpretation.
 - Supplementary records were retained for traceability.
 
+
+## Mason HER2 Dataset Acquisition
+
+Date: November 20, 2026
+
+- AVIDa-hHER2 access was unsuccessful.
+- Selected the public Alchemab HER2 dataset.
+- Original source: Mason et al. (2021).
+- Downloaded all three Parquet partitions.
+- Total records: 22,779.
+- Local dataset storage: 416 KB.
+
+### Dataset characteristics
+- Contains VH, VL, and binary binding labels.
+- Label 1: binder; label 0: non-binder.
+- Previously undersampled and deduplicated by Alchemab.
+- Installed PyArrow 26.0.1 for Parquet processing.
+- Engineered variants will be distinguished from structural antibodies.
+
+
+### Complete dataset inspection
+- Total records: 22,779.
+- Positive records: 11,413.
+- Negative records: 11,366.
+- Unique VH/VL pairs: 22,777.
+- Redundant sequence pairs: 2.
+- Missing values: 0.
+- Conflicting binding labels: 0.
+
+### Positive sequence characteristics
+- Unique positive VH sequences: 11,277.
+- Unique positive VL sequences: 135.
+- All positive VH sequences: 120 amino acids.
+- All positive VL sequences: 107 amino acids.
+- Dominant VL sequence: 11,279 positive records (98.83%).
+
+### Biological interpretation
+- Dataset is dominated by a conserved antibody scaffold.
+- Engineered variants are not independent antibody families.
+- Sequence diversity will be evaluated separately by source.
+- Binding labels do not provide comparative affinity measurements.
+

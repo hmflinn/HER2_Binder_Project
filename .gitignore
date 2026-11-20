@@ -22,3 +22,4 @@ results/tables/FRP5_IMGT_CDRs.csv
 venv/
 .Rhistory
 .RData
+data/raw/Mason_HER2/

@@ -59,4 +59,6 @@ dependencies:
   - wheel=0.45.1
   - xz=5.6.4
   - zlib=1.2.13
+  - pip:
+      - pyarrow==26.0.1
 prefix: /Users/hannahflinn/miniconda3/envs/her2_project
