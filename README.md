@@ -34,7 +34,7 @@ human HER2-binding candidates.
 
 ## Reproducibility
 
-Analysis scripts, software verAnalysis scripts, softods,
+Analysis scripts, software versions, processing methods,
 and results will be documented throughout the project.
 
 Large raw datasets and unpublished laboratory sequences
