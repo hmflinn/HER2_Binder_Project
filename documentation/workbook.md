@@ -38,3 +38,50 @@ during comparative sequence analysis.
 ### Next Steps
 Acquire and inspect publicly available HER2-binding
 antibody sequence and structural datasets.
+
+## Entry 2: Structural Reference Acquisition
+
+Date: 2026-11-20
+
+### Objective
+Acquire experimentally characterized HER2-antibody
+complexes for comparative sequence and structural analysis.
+
+### Data Source
+RCSB Protein Data Bank (https://www.rcsb.org/)
+
+### Structures
+- 1N8Z: HER2-trastuzumab complex
+- 6OGE: HER2-trastuzumab-pertuzumab complex
+
+### Downloaded Data
+FASTA sequences, PDB coordinates, and mmCIF files.
+
+### Chain Assignments
+1N8Z:
+- A: Trastuzumab light chain
+- B: Trastuzumab heavy chain
+- C: HER2 antigen
+
+6OGE:
+- A: HER2 antigen
+- B: Pertuzumab light chain
+- C: Pertuzumab heavy chain
+- D: Trastuzumab light chain
+- E: Trastuzumab heavy chain
+
+### Script
+scripts/download_rcsb_references.sh
+
+### Observations
+All six files downloaded successfully.
+Trastuzumab is represented in both structures,
+demonstrating the need for sequence deduplication.
+
+### Storage
+Structural reference files: 3.6 MB.
+Total project directory: 4.0 MB.
+
+### Next Steps
+Bulk acquisition ofBulk acquisition ofBulk acquia
+and sequence records.
