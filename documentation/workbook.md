@@ -175,3 +175,41 @@ Date: November 20, 2026
 - CDR boundaries require standardized antibody numbering.
 - Results exported to Mason_position_entropy.csv.
 
+
+## Mason HER2 Candidate Curation
+
+- Retained positive binding labels.
+- All 11,413 positive records passed sequence QC.
+- Removed two redundant VH/VL sequence pairs.
+- Removed one exact pair shared with SAbDab2.
+- Final eligible population: 11,410 unique pairs.
+- Randomly sampled 31 pairs using seed 42.
+
+### Sampling results
+- Selected 31 unique VH/VL pairs.
+- Unique selected VH sequences: 31.
+- Unique selected VL sequences: 1.
+- Original partitions: train 22, eval 6, test 3.
+- Sampling was descriptive rather than affinity-based.
+- Full Mason entropy analysis retained all 11,411 pairs.
+
+## Combined Public HER2 Antibody Dataset
+
+- Integrated 19 SAbDab2 and 31 Mason antibody entities.
+- Final public collection: 50 antibody entities.
+- Paired antibodies: 45.
+- Single-domain antibodies: 5.
+- All combined dataset QC checks passed.
+- FRP5 retained separately as a laboratory reference.
+- Source and evidence metadata preserved.
+
+## Computational Environment Validation
+
+- MAFFT version 7.526 installed.
+- R version 4.6.1 available.
+- All six required R packages installed.
+- AbNumber and ANARCI functionality confirmed.
+- IMGT numbering tested using SAB_001.
+- Heavy and kappa light chains correctly identified.
+- All six CDR regions successfully extracted.
+
