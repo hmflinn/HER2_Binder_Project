@@ -1,0 +1,11 @@
+candidate_id,source,format,VH_length,VL_length,PDB_sources,selection_rationale
+SAB_002,SAbDab2,Paired,119,107,1S78;6OGE;8FFJ;8PWH;8Q6J,Structural reference candidate
+SAB_009,SAbDab2,Paired,121,107,5O4G,Distinct VH background
+SAB_001,SAbDab2,Paired,120,107,1N8Z;6OGE;8PWH;8Q6J,Structural comparison reference
+MAS_028,Mason_Alchemab,Paired,120,107,,Representative Mason variant
+SAB_014,SAbDab2,Paired,120,111,8JYR,Low sequence redundancy
+SAB_004,SAbDab2,Paired,120,113,3H3B,Additional sequence diversity
+SAB_007,SAbDab2,Paired,118,110,3WSQ,Distinct VL background
+SAB_012,SAbDab2,Paired,119,113,6J71,Additional paired antibody
+SAB_006,SAbDab2,Paired,117,110,3WLW,Distinct VL background
+SAB_010,SAbDab2,Paired,121,113,6ATT,Additional paired antibody

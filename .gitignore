@@ -28,3 +28,7 @@ data/raw/Mason_HER2/
 data/processed/candidates/Mason_HER2_curated.csv
 data/processed/candidates/Mason_paired_*.fasta
 data/processed/candidates/HER2_public_candidates.csv
+
+# Private FRP5 reference analysis
+results/private_frp5/
+documentation/*.bak

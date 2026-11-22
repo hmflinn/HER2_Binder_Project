@@ -241,3 +241,43 @@ Date: November 20, 2026
 - Figure dimensions: 8 x 10 inches.
 - Figure visually reviewed and approved.
 
+
+## HER2 Sequence Analysis
+
+### IMGT annotation
+- Annotated 50 VH and 45 VL sequences using AbNumber.
+- All 95 variable domains were successfully annotated.
+- VH CDR3 lengths ranged from 7 to 17 amino acids.
+- VL CDR3 lengths ranged from 9 to 11 amino acids.
+- Output: results/tables/HER2_IMGT_CDR_annotations.csv
+
+### Multiple-sequence alignment
+- Aligned VH and VL sequences separately using MAFFT.
+- VH alignment: 50 sequences, 124 columns.
+- VL alignment: 45 sequences, 115 columns.
+- Alignments saved in data/processed/alignments/.
+
+### Pairwise sequence identity
+- Calculated pairwise identity from MAFFT alignments.
+- Compared 1,225 VH sequence pairs.
+- Compared 990 VL sequence pairs.
+- Overall median VH identity: 74.79%.
+- Overall median VL identity: 100%.
+- Within Mason VH median identity: 94.17%.
+- Within Mason VL median identity: 100%.
+- Within SAbDab2 VH median identity: 57.52%.
+- Within SAbDab2 VL median identity: 59.63%.
+- Pairwise comparisons are not independent observations.
+- Identity does not establish binding affinity or specificity.
+
+### Candidate prioritization
+- Selected 10 paired candidates from the 50-candidate dataset.
+- Included 9 SAbDab2 and 1 Mason candidate.
+- All 10 candidates have both VH and VL sequences.
+- Nine candidates have associated PDB references.
+- Considered sequence diversity and structural evidence.
+- Selection was exploratory, not globally optimized.
+- Sequence similarity does not predict binding affinity.
+- Shortlist: results/tables/HER2_candidate_shortlist.csv
+- Script: scripts/create_her2_shortlist.py
+
